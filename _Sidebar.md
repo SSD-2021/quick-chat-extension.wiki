@@ -1,0 +1,1 @@
+https://github.com/SSD-2021/quick-chat-extension/wiki
