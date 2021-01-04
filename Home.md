@@ -1,4 +1,4 @@
-## :kiss: Quick Chat :kiss:
+## :lips: Quick Chat :lips:
 
 ### :family: Members
 - [이상민](https://github.com/sangm1n)
