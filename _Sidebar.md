@@ -25,8 +25,5 @@
 
 ---
 ### :office: Meeting
-<details>
-    <summary>January</summary>
 
-  - [2021.01.03]()
-</details>
+- [2021-01-04](https://github.com/SSD-2021/quick-chat-extension/wiki/%5BMeet%5D-2021.01.04)
