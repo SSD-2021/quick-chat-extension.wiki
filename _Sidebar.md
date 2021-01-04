@@ -24,7 +24,7 @@
 </details>
 
 ---
-:office: Meeting
+### :office: Meeting
 <details>
     <summary>January</summary>
 
