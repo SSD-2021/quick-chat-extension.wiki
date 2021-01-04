@@ -1,4 +1,4 @@
-## :lips: Quick Chat :lips:
+## :cyclone: Quick Chat
 
 ### :family: Members
 - [이상민](https://github.com/sangm1n)
